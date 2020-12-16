@@ -1,40 +1,13 @@
 # Terminal
 TBD.
 
-```
-// Mouse mod bits
-            // --------------
-            //              1
-            //             2|
-            //            4||
-            //           8|||
-            //         16||||
-            //        32|||||
-            //       64||||||
-            //     128|||||||
-            //       ||||||||
-            //       vvvvvvvv
-            //       00000000
-            //     <---^--^-^
-            //         |  | |
-            // more mods  | |
-            //    modifiers |
-            //         button
-
-            // Button options
-            // 0 = MB1 pressed
-            // 1 = MB2 pressed
-            // 2 = MB3 pressed
-            // 3 = released
-```
-
 ---
 
 ## Input sequences
 
-### Modifier keys
+### Special keys and modifiers
 In addition to reading which key was pressed during input, one can also read which (if any)
-modifier keys were held down during the keypress. There are two formats for this:
+modifier keys were held down during the keypress. There are two formats for this.
 
 #### VT format - `$CSI <key> [; <mod> ] ~` 
 If the terminating character is '~', the first number must be present and is a keycode number,
@@ -142,4 +115,35 @@ boolean[] calculateModKeys(int modifier){
     
     return modifierBits;
 }
+```
+
+---
+
+### Mouse input
+
+#### Value table
+```
+// Mouse mod bits
+//              1
+//             2|
+//            4||
+//           8|||
+//         16||||
+//        32|||||
+//       64||||||
+//     128|||||||
+//       ||||||||
+//       vvvvvvvv
+//       00000000
+//     <---^--^-^
+//         |  | |
+// more mods  | |
+//    modifiers |
+//         button
+
+// Button options
+// 0 = MB1 pressed
+// 1 = MB2 pressed
+// 2 = MB3 pressed
+// 3 = released
 ```
