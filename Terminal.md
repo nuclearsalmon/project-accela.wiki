@@ -101,7 +101,7 @@ The modifier is a digit that defaults to 1. After subtracting one (1) it becomes
 
 #### Value table
 This is merely meant to be used as a bug/sanity check, 
-I recommend using something akin to this [example](#modkey-example-code) to calculate the value.
+I recommend using something akin to this [example](#modkey-example-code) if you want to calculate the value.
 
   Code   | Modifiers
 -------- | -------------------------
