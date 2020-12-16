@@ -1,5 +1,5 @@
 # Project Accela
-* [Home](./Home)
+* [Home](.)
 * [Introduction](./Introduction)
 * [Configuration](./Configuration)
 * [Tutorials](./Tutorials)
