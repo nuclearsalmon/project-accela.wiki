@@ -1,11 +1,11 @@
 # Project Accela
-* [Home](./home)
-* [Introduction](./introduction)
-* [Configuration](./configuration)
-* [Tutorials](./tutorials)
-* [Plugins](./plugins)
+* [Home](./Home)
+* [Introduction](./Introduction)
+* [Configuration](./Configuration)
+* [Tutorials](./Tutorials)
+* [Plugins](./Plugins)
 
 ### Specifications
-* [Telnet](./telnet)
-* [ANSI](./ansi)
-* [Xterm](./xterm)
+* [Telnet](./Telnet)
+* [ANSI](./Ansi)
+* [Xterm](./Xterm)
