@@ -1,35 +1,6 @@
 # Terminal
 TBD.
 
- vt sequences:
-   <esc>[1~    - Home        <esc>[16~   -            <esc>[31~   - F17
-   <esc>[2~    - Insert      <esc>[17~   - F6         <esc>[32~   - F18
-   <esc>[3~    - Delete      <esc>[18~   - F7         <esc>[33~   - F19
-   <esc>[4~    - End         <esc>[19~   - F8         <esc>[34~   - F20
-   <esc>[5~    - PgUp        <esc>[20~   - F9         <esc>[35~   -
-   <esc>[6~    - PgDn        <esc>[21~   - F10
-   <esc>[7~    - Home        <esc>[22~   -
-   <esc>[8~    - End         <esc>[23~   - F11
-   <esc>[9~    -             <esc>[24~   - F12
-   <esc>[10~   - F0          <esc>[25~   - F13
-   <esc>[11~   - F1          <esc>[26~   - F14
-   <esc>[12~   - F2          <esc>[27~   -
-   <esc>[13~   - F3          <esc>[28~   - F15
-   <esc>[14~   - F4          <esc>[29~   - F16
-   <esc>[15~   - F5          <esc>[30~   -
-
- xterm sequences:
-   <esc>[A     - Up          <esc>[K     -            <esc>[U     -
-   <esc>[B     - Down        <esc>[L     -            <esc>[V     -
-   <esc>[C     - Right       <esc>[M     -            <esc>[W     -
-   <esc>[D     - Left        <esc>[N     -            <esc>[X     -
-   <esc>[E     -             <esc>[O     -            <esc>[Y     -
-   <esc>[F     - End         <esc>[1P    - F1         <esc>[Z     -
-   <esc>[G     - Keypad 5    <esc>[1Q    - F2
-   <esc>[H     - Home        <esc>[1R    - F3
-   <esc>[I     -             <esc>[1S    - F4
-   <esc>[J     -             <esc>[T     -
-
 // Mouse mod bits
             // --------------
             //              1
@@ -63,6 +34,8 @@ TBD.
 In addition to reading which key was pressed during input, one can also read which (if any)
 modifier keys were held down during the keypress. There are two formats for this:
 
+<br>
+
 #### VT format - `$CSI <key> [; <mod> ] ~` 
 If the terminating character is '~', the first number must be present and is a keycode number,
 the second number is an optional modifier value.
@@ -70,6 +43,27 @@ the second number is an optional modifier value.
 #### Examples
 * Example with no modifier: `$CSI 4~`
 * Example with modifier `$CSI 4;2~`
+
+#### Value table
+```
+<esc>[1~    - Home        <esc>[16~   -            <esc>[31~   - F17
+<esc>[2~    - Insert      <esc>[17~   - F6         <esc>[32~   - F18
+<esc>[3~    - Delete      <esc>[18~   - F7         <esc>[33~   - F19
+<esc>[4~    - End         <esc>[19~   - F8         <esc>[34~   - F20
+<esc>[5~    - PgUp        <esc>[20~   - F9         <esc>[35~   -
+<esc>[6~    - PgDn        <esc>[21~   - F10
+<esc>[7~    - Home        <esc>[22~   -
+<esc>[8~    - End         <esc>[23~   - F11
+<esc>[9~    -             <esc>[24~   - F12
+<esc>[10~   - F0          <esc>[25~   - F13
+<esc>[11~   - F1          <esc>[26~   - F14
+<esc>[12~   - F2          <esc>[27~   -
+<esc>[13~   - F3          <esc>[28~   - F15
+<esc>[14~   - F4          <esc>[29~   - F16
+<esc>[15~   - F5          <esc>[30~   -
+```
+
+<br>
 
 #### Xterm format - `$CSI [mod] <key>` 
 If the terminating character is a letter, the letter is the keycode value,
@@ -79,7 +73,21 @@ and the optional number is the modifier value.
 * Example with no modifier `$CSI F`
 * Example with modifier `$CSI 5F`
 
-<br>
+#### Value table
+```
+<esc>[A     - Up          <esc>[K     -            <esc>[U     -
+<esc>[B     - Down        <esc>[L     -            <esc>[V     -
+<esc>[C     - Right       <esc>[M     -            <esc>[W     -
+<esc>[D     - Left        <esc>[N     -            <esc>[X     -
+<esc>[E     -             <esc>[O     -            <esc>[Y     -
+<esc>[F     - End         <esc>[1P    - F1         <esc>[Z     -
+<esc>[G     - Keypad 5    <esc>[1Q    - F2
+<esc>[H     - Home        <esc>[1R    - F3
+<esc>[I     -             <esc>[1S    - F4
+<esc>[J     -             <esc>[T     -
+```
+
+---
 
 ### The modifier value
 The modifier is a digit that defaults to 1. After subtracting one (1) it becomes a bitmap of modifier keys being pressed:
