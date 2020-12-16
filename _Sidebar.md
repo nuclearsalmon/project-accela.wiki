@@ -5,7 +5,7 @@
 * [Tutorials](./tutorials)
 * [Plugins](./plugins)
 
-## Specifications
+### Specifications
 * [Telnet](./telnet)
 * [ANSI](./ansi)
 * [Xterm](./xterm)
