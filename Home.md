@@ -5,7 +5,7 @@ I plan on not only documenting my software, but also touch upon common standards
 This includes the various specifications that make up the telnet protocol, as well as terminal specifications from ANSI and xterm.
 
 ## Resources
-* [Home](./Home)
+* [Home](.)
 * [Introduction](./Introduction)
 * [Configuration](./Configuration)
 * [Tutorials](./Tutorials)
