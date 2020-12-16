@@ -124,22 +124,22 @@ boolean[] calculateModKeys(int modifier){
 #### Value table
 ```
 Mouse mod bits
-            1
-           2|
-          4||
-         8|||
-       16||||
-      32|||||
-     64||||||
-   128|||||||
-     ||||||||
-     vvvvvvvv
-     00000000
-   <---^--^-^
-        | | |
-more mods | |
-  modifiers |
-       button
+             1
+            2|
+           4||
+          8|||
+        16||||
+       32|||||
+      64||||||
+    128|||||||
+      ||||||||
+      vvvvvvvv
+      00000000
+      --^--^-^
+        |  | |
+more mods  | |
+   modifiers |
+        button
 
 Button options
 0 = MB1 pressed
