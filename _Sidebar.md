@@ -1,7 +1,11 @@
-# Navigation
-* [Home](./Home)
+# Project Accela
+* [Home](./home)
+* [Introduction](./introduction)
+* [Configuration](./configuration)
+* [Tutorials](./tutorials)
+* [Plugins](./plugins)
 
-# Specifications
-
-* [Telnet](./Telnet)
-* [Terminal](./Terminal)
+## Specifications
+* [Telnet](./telnet)
+* [ANSI](./ansi)
+* [Xterm](./xterm)
