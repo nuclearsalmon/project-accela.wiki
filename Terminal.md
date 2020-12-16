@@ -55,6 +55,8 @@ TBD.
             // 2 = MB3 pressed
             // 3 = released
 
+---
+
 ## Input sequences
 
 ### Modifier keys
@@ -76,6 +78,8 @@ and the optional number is the modifier value.
 #### Examples
 * Example with no modifier `$CSI F`
 * Example with modifier `$CSI 5F`
+
+<br>
 
 ### The modifier value
 The modifier is a digit that defaults to 1. After subtracting one (1) it becomes a bitmap of modifier keys being pressed:
