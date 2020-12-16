@@ -1,9 +1,12 @@
 # Terminal
 TBD.
 
-## Modifier keys
+## Input sequences
 
-### Example code (java)
+### Modifier keys
+
+
+#### Example code (java)
 ```java
 /*
  * @param modifier The modifier char (as int).
