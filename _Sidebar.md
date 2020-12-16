@@ -1,3 +1,3 @@
-### Specifications
+# Specifications
 * [Telnet](./Telnet)
 * [Terminal](./Terminal)
