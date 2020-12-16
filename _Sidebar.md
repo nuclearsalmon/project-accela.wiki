@@ -1,5 +1,7 @@
+# Navigation
+* [Home](./Home)
+
 # Specifications
 
-[Telnet](./Telnet)
-
-[Terminal](./Terminal)
+* [Telnet](./Telnet)
+* [Terminal](./Terminal)
