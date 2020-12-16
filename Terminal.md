@@ -1,5 +1,6 @@
 # Terminal
 TBD.
+
  vt sequences:
    <esc>[1~    - Home        <esc>[16~   -            <esc>[31~   - F17
    <esc>[2~    - Insert      <esc>[17~   - F6         <esc>[32~   - F18
@@ -16,6 +17,7 @@ TBD.
    <esc>[13~   - F3          <esc>[28~   - F15
    <esc>[14~   - F4          <esc>[29~   - F16
    <esc>[15~   - F5          <esc>[30~   -
+
  xterm sequences:
    <esc>[A     - Up          <esc>[K     -            <esc>[U     -
    <esc>[B     - Down        <esc>[L     -            <esc>[V     -
@@ -27,37 +29,6 @@ TBD.
    <esc>[H     - Home        <esc>[1R    - F3
    <esc>[I     -             <esc>[1S    - F4
    <esc>[J     -             <esc>[T     -
-
-MODIFIER KEYS
- If the terminating character is '~', the first number must be present and is a keycode number,
- the second number is an optional modifier value.
-
- If the terminating character is a letter, the letter is the keycode value,
- and the optional number is the modifier value.
-
- The modifier defaults to 1, and after subtracting 1 is a bitmap of modifier keys being pressed:
- Meta-Ctrl-Alt-Shift. (8-4-2-1)
- So, for example, <esc>[4;2~ is Shift-End, <esc>[20~ is function key 9, <esc>[5C is Ctrl-Right.
-
- Modifier key codes according to xterm (https://invisible-island.net/xterm/ctlseqs/ctlseqs.txt)
-    Code     Modifiers
-  ---------+---------------------------
-     2     | Shift
-     3     | Alt
-     4     | Shift + Alt
-     5     | Control
-     6     | Shift + Control
-     7     | Alt + Control
-     8     | Shift + Alt + Control
-     9     | Meta
-     10    | Meta + Shift
-     11    | Meta + Alt
-     12    | Meta + Alt + Shift
-     13    | Meta + Ctrl
-     14    | Meta + Ctrl + Shift
-     15    | Meta + Ctrl + Alt
-     16    | Meta + Ctrl + Alt + Shift
-  ---------+---------------------------
 
 // Mouse mod bits
             // --------------
@@ -87,23 +58,65 @@ MODIFIER KEYS
 ## Input sequences
 
 ### Modifier keys
+In addition to reading which key was pressed during input, one can also read which (if any)
+modifier keys were held down during the keypress. There are two formats for this:
+
+#### VT format - `$CSI <key> [; <mod> ] ~` 
+* Example with no modifier: `<esc>[4~`
+* Example with modifier `<esc>[4;2~`
+
+If the terminating character is '~', the first number must be present and is a keycode number,
+the second number is an optional modifier value.
+
+#### Xterm format - `$CSI [mod] <key>` 
+* Example with no modifier `<esc>[F`
+* Example with modifier `<esc>[5F`
+
+If the terminating character is a letter, the letter is the keycode value,
+and the optional number is the modifier value.
+
+### The modifier
+The modifier is a digit that defaults to 1. After subtracting one (1) it becomes a bitmap of modifier keys being pressed:
+"Meta-Ctrl-Alt-Shift", or in when represented as binary "8-4-2-1".
+
+So, for example, <esc>[4;2~ is Shift-End, <esc>[20~ is function key 9, <esc>[5C is Ctrl-Right.
+
+Modifier key codes according to xterm (https://invisible-island.net/xterm/ctlseqs/ctlseqs.txt)
+    Code     Modifiers
+  ---------+---------------------------
+     2     | Shift
+     3     | Alt
+     4     | Shift + Alt
+     5     | Control
+     6     | Shift + Control
+     7     | Alt + Control
+     8     | Shift + Alt + Control
+     9     | Meta
+     10    | Meta + Shift
+     11    | Meta + Alt
+     12    | Meta + Alt + Shift
+     13    | Meta + Ctrl
+     14    | Meta + Ctrl + Shift
+     15    | Meta + Ctrl + Alt
+     16    | Meta + Ctrl + Alt + Shift
+  ---------+---------------------------
 
 
 #### Example code (java)
 ```java
 /*
  * @param modifier The modifier char (as int).
- * @return An array of modifier key states in the following order: { SHIFT, CTRL, ALT, META }.
+ * @return An array of modifier key states in the following order: { META, CTRL, ALT, SHIFT }.
  */
 boolean[] calculateModKeys(int modifier){
-    // Comes in an order of SHIFT, CTRL, ALT, META.
+    // Order: { META, CTRL, ALT, SHIFT }.
     boolean[] modifierBits = new boolean[]{ false, false, false, false };
     
     // Subtract 1 to create a valid bitmap
     modifier--;
     
     // Calculate which modifier keys were active
-    for (int i = 0; i < 4; i++) {
+    for (int i = 3; i >= 0; i--) {
         modifierBits[i] = ((modifier >> i) & 1) == 1;
     }
     
