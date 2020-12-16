@@ -1,6 +1,7 @@
 # Terminal
 TBD.
 
+```
 // Mouse mod bits
             // --------------
             //              1
@@ -25,6 +26,7 @@ TBD.
             // 1 = MB2 pressed
             // 2 = MB3 pressed
             // 3 = released
+```
 
 ---
 
@@ -33,8 +35,6 @@ TBD.
 ### Modifier keys
 In addition to reading which key was pressed during input, one can also read which (if any)
 modifier keys were held down during the keypress. There are two formats for this:
-
-<br>
 
 #### VT format - `$CSI <key> [; <mod> ] ~` 
 If the terminating character is '~', the first number must be present and is a keycode number,
@@ -62,8 +62,6 @@ the second number is an optional modifier value.
 <esc>[14~   - F4          <esc>[29~   - F16
 <esc>[15~   - F5          <esc>[30~   -
 ```
-
-<br>
 
 #### Xterm format - `$CSI [mod] <key>` 
 If the terminating character is a letter, the letter is the keycode value,
