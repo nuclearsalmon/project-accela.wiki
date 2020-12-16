@@ -6,8 +6,8 @@ TBD.
 ## Input sequences
 
 ### Special keys and modifiers
-In addition to reading which key was pressed during input, one can also read which (if any)
-modifier keys were held down during the keypress. There are two formats for this.
+In addition to reading which key was pressed during input, you can also read any
+modifier keys which were held down during the keypress.
 
 #### VT format - `$CSI <key> [; <mod> ] ~` 
 If the terminating character is '~', the first number must be present and is a keycode number,
