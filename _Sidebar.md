@@ -6,6 +6,5 @@
 * [[Plugins]]
 
 ### Specifications
+* [[Terminal]]
 * [[Telnet]]
-* [[ANSI]]
-* [[Xterm]]
