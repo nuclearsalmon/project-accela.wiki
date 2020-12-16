@@ -62,46 +62,56 @@ In addition to reading which key was pressed during input, one can also read whi
 modifier keys were held down during the keypress. There are two formats for this:
 
 #### VT format - `$CSI <key> [; <mod> ] ~` 
-* Example with no modifier: `<esc>[4~`
-* Example with modifier `<esc>[4;2~`
-
 If the terminating character is '~', the first number must be present and is a keycode number,
 the second number is an optional modifier value.
 
-#### Xterm format - `$CSI [mod] <key>` 
-* Example with no modifier `<esc>[F`
-* Example with modifier `<esc>[5F`
+#### Examples
+* Example with no modifier: `$CSI 4~`
+* Example with modifier `$CSI 4;2~`
 
+#### Xterm format - `$CSI [mod] <key>` 
 If the terminating character is a letter, the letter is the keycode value,
 and the optional number is the modifier value.
 
-### The modifier
+#### Examples
+* Example with no modifier `$CSI F`
+* Example with modifier `$CSI 5F`
+
+### The modifier value
 The modifier is a digit that defaults to 1. After subtracting one (1) it becomes a bitmap of modifier keys being pressed:
-"Meta-Ctrl-Alt-Shift", or in when represented as binary "8-4-2-1".
+"META-CTRL-ALT-SHIFT", or in when represented as binary "8-4-2-1".
 
-So, for example, <esc>[4;2~ is Shift-End, <esc>[20~ is function key 9, <esc>[5C is Ctrl-Right.
+#### Examples
+* `$CSI 4 ; 2 ~`
+  * Key: End
+  * Modifier(s): SHIFT
+* `$CSI 6C`
+  * Key: Arrow right
+  * Modifier(s): SHIFT, CTRL
 
-Modifier key codes according to xterm (https://invisible-island.net/xterm/ctlseqs/ctlseqs.txt)
-    Code     Modifiers
-  ---------+---------------------------
-     2     | Shift
-     3     | Alt
-     4     | Shift + Alt
-     5     | Control
-     6     | Shift + Control
-     7     | Alt + Control
-     8     | Shift + Alt + Control
-     9     | Meta
-     10    | Meta + Shift
-     11    | Meta + Alt
-     12    | Meta + Alt + Shift
-     13    | Meta + Ctrl
-     14    | Meta + Ctrl + Shift
-     15    | Meta + Ctrl + Alt
-     16    | Meta + Ctrl + Alt + Shift
-  ---------+---------------------------
+#### Value table
+This is merely meant to be used as a bug/sanity check, 
+I recommend using something akin to this [example](#modkey-example-code) to calculate the value.
 
+  Code   | Modifiers
+-------- | -------------------------
+   2     | Shift
+   3     | Alt
+   4     | Shift + Alt
+   5     | Control
+   6     | Shift + Control
+   7     | Alt + Control
+   8     | Shift + Alt + Control
+   9     | Meta
+   10    | Meta + Shift
+   11    | Meta + Alt
+   12    | Meta + Alt + Shift
+   13    | Meta + Ctrl
+   14    | Meta + Ctrl + Shift
+   15    | Meta + Ctrl + Alt
+   16    | Meta + Ctrl + Alt + Shift
 
+<a name="modkey-example-code"></a>
 #### Example code (java)
 ```java
 /*
