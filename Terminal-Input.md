@@ -2,7 +2,13 @@
 
 ## Character Sets
 
-### CP437
+### CP437 / IBM437
+As CP437 (also known as IBM437) is by far the most common charset for BBSes,
+I figured it would be useful to have a section dedicated to it.
+
+Regarding unprintable control characters, a hack that can be used to print them is to enable Doorway mode. Doorway mode has the effect of treating almost most characters literally, not inprepreting most of the C0 control characters.
+Alternatively, if unicode is supported by the software, I recommend using that instead as doorway mode is poorly documented and has various caveats associated with it.
+
 ```
                             Code Page 437
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┐
