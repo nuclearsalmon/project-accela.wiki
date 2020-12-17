@@ -1,4 +1,5 @@
 # Character Sets
+A short overview of character sets, intended to document the characters provided, what not to print, etc.
 
 ## CP437 / IBM437
 As CP437 (also known as IBM437) is by far the most common charset for BBSes,
