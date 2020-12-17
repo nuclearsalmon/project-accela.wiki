@@ -8,7 +8,7 @@ Most linux terminals implement it flawlessly however, so that's good. More on th
 
 ### Netrunner format
 For unknown reasons, Netrunner deviates from the standard xterm format in this regard.
-* Instead of offsetting by 32, it instead offsets by 40. 
+* Offset by 40 instead of 32. 
 * It only sends the starting click, so there is no support for mouse drag or movement tracking.
 
 `$CSI M 0 <x (%s)> <y (%s)>`
