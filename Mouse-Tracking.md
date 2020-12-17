@@ -43,7 +43,7 @@ Mouse mod bits
       00000000
       --^--^-^
         |  | |
-more mods  | |
+more info  | |
    modifiers |
         button
 
