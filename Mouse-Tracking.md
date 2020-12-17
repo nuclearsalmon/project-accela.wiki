@@ -4,8 +4,8 @@ Most linux terminals seem to have implemented support for mouse tracking, howeve
 ## Xterm format
 Xterm supports a variety of mouse modes,
 
-## Netrunner format
-Netrunner (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
+## NetRunner format
+NetRunner (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
 
 * Initiated by `$CSI ? 1000 h`.
 * Somewhat based on the Xterm spec, but not 100% compatible
