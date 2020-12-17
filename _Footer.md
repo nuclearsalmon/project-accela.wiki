@@ -21,7 +21,7 @@ Unless marked as _literal_, spaces are not to be taken literally, and are only t
 * `%(<custom condition>)`: Custom condition(s).
 
 ### Some common predefined values
-More values can be defined in each wiki page, typically at the bottom of said page.
+More values can be defined in each wiki page, these are just some common ones. Additional values are usually at the bottom of said pages, or explained in a table with acronyms.
 * `$ESC`: "Escape", character 27.
 * `$CSI`: Control Sequence Inducer, AKA `$ESC\[`
 * `$SP`: "Space", character 32.
