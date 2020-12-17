@@ -17,9 +17,9 @@ They exist to improve readability and make it easier to understand the requireme
   * See [predefined values](#predefined-values).
 
 ## Value allowance
-* `%d`: Digits only.
-* `%a`: Alphanumerics only.
-* `%l`: Letters only.
+* `%d`: Single digit only.
+* `%a`: Single alphanumeric character only.
+* `%l`: Single letter only.
 * `%s`: String (any).
 * `%(<custom condition>)`: Custom condition(s).
 
