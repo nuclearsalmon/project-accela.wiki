@@ -8,7 +8,7 @@
 ### Specifications
 
 #### Terminal
-* [[Terminal-Input]]
+* [[Terminal Input]]
   * [[Character Sets]]
   * [[Mouse Tracking]]
   * [[Special Keys]]
