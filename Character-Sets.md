@@ -1,13 +1,14 @@
 # Character Sets
 A short overview of character sets, intended to document the characters provided, what not to print, etc.
 
-## CP437 / IBM437
-As CP437 (also known as IBM437) is by far the most common charset for BBSes,
-I figured it would be useful to have a section dedicated to it.
+## Code Page 437 / IBM437 / CP437
+Despite Unicode becoming increasingly common, Code Page 437 is by far the most common charset for BBSes.
+A character from IBM437 is represented as a single byte.
 
-Regarding unprintable control characters, a hack that can be used to print them is to enable Doorway mode. Doorway mode has the effect of treating almost most characters literally, not inprepreting most of the C0 control characters.
-Alternatively, if unicode is supported by the software, I recommend using that instead as doorway mode is poorly documented and has various caveats associated with it.
+### Quick facts
+* Aliases: IBM437, CP437, 437, OEM-US, OEM 437, PC-8, DOS Latin US
 
+### Tables
 ```
                             Code Page 437
 ┌───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┬───┐
@@ -61,8 +62,10 @@ Alternatively, if unicode is supported by the software, I recommend using that i
 │ F_│ ≡ │ ± │ ≥ │ ≤ │ ⌠ │ ⌡ │ ÷ │ ≈ │ ° │ ∙ │ · │ √ │ ⁿ │ ² │ ■ │NBS│
 │   │240│241│242│243│244│245│246│247│248│249│250│251│252│253│254│255│
 └───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┴───┘
+```
 
-     Special control characters (some APIs will not print these)
+```
+      Special characters (some software will not print these)
 ┌───┬───┬───────────────────────────────────────────────────────────┐
 │DEC│CHR│Description                                                │
 ├───┼───┼───────────────────────────────────────────────────────────┤
@@ -133,6 +136,15 @@ Alternatively, if unicode is supported by the software, I recommend using that i
 │255│NBS│ NBSP (Non Breaking Space)                                 │
 └───┴───┴───────────────────────────────────────────────────────────┘
 ```
+
+### Unprintable characters
+It is worth noting that characters in the range of 0-31 are known as C1 Control Characters and are normally not printable due to serving other purposes, or they represent special actions rather than explicit characters. For example,  VT it actually represents a Vertical Tab when printed, or the TAB key on a keyboard.
+
+A hack that can be used to print these as literal characters (ex "♂" instead of $TAB when sending TAB), is to enable Doorway mode. Doorway mode has the effect of treating almost most characters literally, not inprepreting most of the C0 control characters.
+
+Alternatively, if unicode is supported by the software, I recommend using that instead since doorway mode is poorly documented and has various caveats associated with it.
+
+---
 
 ## Unicode
 tbd.
