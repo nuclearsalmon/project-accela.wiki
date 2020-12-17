@@ -1,5 +1,5 @@
 # Mouse Tracking
-Most linux terminals seem to have implemented support for mouse tracking, however most BBS-aimed terminals don't, or they deviate from the standards set by Xterm.
+Most linux terminals seem to have implemented support for mouse tracking, however most BBS-aimed terminals either don't, or they frequently deviate from the standards set by Xterm.
 
 ## Xterm format
 Xterm supports a variety of mouse modes,
