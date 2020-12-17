@@ -11,7 +11,7 @@ Unless marked as _literal_, spaces are not to be taken literally, and are only t
 * Literal `"arg"` or `arg`
 * Acronym or predefined value `$arg`
   * For example `$ESC` refers to character 27, "escape".
-  * See [[#predefined-values]].
+  * See [predefined values](#predefined-values).
 
 ### Predefined values
 * `$ESC`: "Escape", character 27.
