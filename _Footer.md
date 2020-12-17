@@ -13,6 +13,13 @@ Unless marked as _literal_, spaces are not to be taken literally, and are only t
   * For example `$ESC` refers to character 27, "escape".
   * See [predefined values](#predefined-values).
 
+### Value allowance
+* `%d`: Digits only.
+* `%a`: Alphanumerics only.
+* `%l`: Letters only.
+* `%s`: String (any).
+* `%(<custom condition>)`: Custom condition(s).
+
 ### Predefined values
 * `$ESC`: "Escape", character 27.
 * `$CSI`: Control Sequence Inducer, AKA `$ESC\[`
