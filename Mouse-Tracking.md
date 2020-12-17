@@ -10,6 +10,7 @@ Xterm's mouse format is the standard that is expected from most terminals. It su
 * To disable mouse tracking: `$CSI ? <mode (%d...)> l`
 
 #### Mouse tracking modes
+tbd.
 
 ### NetRunner format
 NetRunner (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
