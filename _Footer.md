@@ -17,11 +17,16 @@ They exist to improve readability and make it easier to understand the requireme
   * See [predefined values](#predefined-values).
 
 ## Value allowance
-* `%d`: Single digit only.
+* `%d`: Single numeric only.
 * `%a`: Single alphanumeric character only.
 * `%l`: Single letter only.
-* `%s`: String (any).
+* `%s`: String (any length unless specified otherwise in a custom condition).
 * `%(<custom condition>)`: Custom condition(s).
+### Additional rules
+* `...` can be suffixed to indicate that any length is possible
+  * Example: `%d...`
+* `(<%d> - <%d>)` can be suffixed to specify a custom length
+  * Example: `%a(1-5)`
 
 ## Some common predefined values
 More values can be defined in each wiki page, these are just some common ones. Additional values are usually at the bottom of said pages, or explained in tables with acronyms.
