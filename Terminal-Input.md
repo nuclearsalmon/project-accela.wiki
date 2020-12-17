@@ -129,6 +129,8 @@
 └───┴───┴───────────────────────────────────────────────────────────┘
 ```
 
+---
+
 ## Mouse Tracking
 Most linux terminals seem to have implemented support for mouse tracking, however most BBS-aimed terminals don't, or they deviate from the standards set by Xterm.
 
