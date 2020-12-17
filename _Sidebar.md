@@ -8,7 +8,8 @@
 ### Specifications
 
 #### Terminal
-* [[Terminal Input]]
+* [[Terminal-Input]]
+  * [Character Sets](./Terminal---Input---Character-Sets)
 
 #### Network protocol
 * [[Telnet]]
