@@ -22,16 +22,13 @@ They exist to improve readability and make it easier to understand the requireme
 * `%l`: Single letter only.
 * `%s`: String (any length unless specified otherwise in a custom condition).
 * `%(<custom condition>)`: Custom condition(s).
+* `...` can be suffixed to indicate that any amount greater than 0 is accepted
 
-### Additional information
-* `...` can be suffixed to indicate that any length is possible
-  * Example: `%d...`
+### A few examples
 * `(length <%d> - <%d>)` can be suffixed to specify a custom length
   * Example: `%a(length 1-5)`
 * `(range <%d> - <%d>)` can be suffixed to specify a custom range
   * Example: `%a(range 9-1005)`
-
-And so on...
 
 ## Some common predefined values
 More values can be defined in each wiki page, these are just some common ones. Additional values are usually at the bottom of said pages, or explained in tables with acronyms. Uppercase letters are not required, but strongly recommended.
