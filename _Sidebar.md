@@ -11,7 +11,7 @@
 * [[Character Sets]]
 * [[Terminal Input]]
   * [[Mouse Tracking]]
-  * [[Special Keys]]
+  * [[Special Keys and Modifiers]]
 
 #### Network protocol
 * [[Telnet]]
