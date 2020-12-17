@@ -20,7 +20,8 @@ Unless marked as _literal_, spaces are not to be taken literally, and are only t
 * `%s`: String (any).
 * `%(<custom condition>)`: Custom condition(s).
 
-### Predefined values
+### Some common predefined values
+More values can be defined in each wiki page, typically at the bottom of said page.
 * `$ESC`: "Escape", character 27.
 * `$CSI`: Control Sequence Inducer, AKA `$ESC\[`
 * `$SP`: "Space", character 32.
