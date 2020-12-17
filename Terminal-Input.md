@@ -6,12 +6,25 @@ Most linux terminals implement it flawlessly however, so that's good. More on th
 
 ### Xterm format
 
-### Netrunner format
-For unknown reasons, Netrunner deviates from the standard xterm format in this regard.
-* Offset by 40 instead of 32. 
-* It only sends the starting click, so there is no support for mouse drag or movement tracking.
 
-`$CSI M 0 <x (%s)> <y (%s)>`
+### Netrunner format
+* Initiated by `$CSI ? 1000 h`.
+* Somewhat based on the Xterm spec, but not 100% compatible
+  * **Values are offset by 40 instead of 32.**
+  * The sequences are formatted as `$CSI M 0 <x (%s)> <y (%s)>`, does not follow Xterm specifications.
+  * Only supports mode `1000`, meaning there is no support for movement tracking.
+  * Deviates from xterm standard by only sending the starting click, meaning there is no support for mouse drag.
+
+### SyncTERM format
+I haven't managed to get SyncTERM's mouse tracking to work,
+but supposedly the following is true about it (take this with a grain of salt):
+
+* Initiated by `$CSI = 255 h` `$CSI ? 1000 h`.
+  * `$CSI = 255 h` enables doorway mode, which supposedly is needed for it to work.
+* Somewhat based on the Xterm spec, but not 100% compatible
+  * The sequences are formatted the same as Xterm
+  * Only supports mode `1000`, meaning there is no support for movement tracking.
+  * Deviates from xterm standard by only sending the starting click, meaning there is no support for mouse drag.
 
 ### Value table
 ```
