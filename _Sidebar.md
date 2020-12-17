@@ -6,5 +6,9 @@
 * [[Plugins]]
 
 ### Specifications
-* [[Terminal]]
+
+#### Terminal
+* [[Terminal Input]]
+
+#### Network protocols
 * [[Telnet]]
