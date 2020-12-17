@@ -1,6 +1,14 @@
 # Terminal - Input sequences
 
 ## Mouse input
+Support for mouse tracking in most BBS-aimed terminals seems to be shaky at best.
+Most linux terminals implement it flawlessly however, so that's good. More on this later.
+
+### Xterm format
+
+
+### Netrunner format
+`$CSI M 0 <x (%s)> <y (%s)>`
 
 ### Value table
 ```
