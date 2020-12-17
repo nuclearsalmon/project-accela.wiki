@@ -12,21 +12,21 @@ the second number is an optional modifier value.
 
 ### Value table
 ```
-$CSI 1~    - Home        $CSI 16~   -         $CSI 31~   - F17
-$CSI 2~    - Insert      $CSI 17~   - F6      $CSI 32~   - F18
-$CSI 3~    - Delete      $CSI 18~   - F7      $CSI 33~   - F19
-$CSI 4~    - End         $CSI 19~   - F8      $CSI 34~   - F20
-$CSI 5~    - PgUp        $CSI 20~   - F9      $CSI 35~   -
-$CSI 6~    - PgDn        $CSI 21~   - F10
-$CSI 7~    - Home        $CSI 22~   -
-$CSI 8~    - End         $CSI 23~   - F11
-$CSI 9~    -             $CSI 24~   - F12
-$CSI 10~   - F0          $CSI 25~   - F13
-$CSI 11~   - F1          $CSI 26~   - F14
-$CSI 12~   - F2          $CSI 27~   -
-$CSI 13~   - F3          $CSI 28~   - F15
-$CSI 14~   - F4          $CSI 29~   - F16
-$CSI 15~   - F5          $CSI 30~   -
+$CSI 1~    - Home     | $CSI 16~   -       | $CSI 31~   - F17
+$CSI 2~    - Insert   | $CSI 17~   - F6    | $CSI 32~   - F18
+$CSI 3~    - Delete   | $CSI 18~   - F7    | $CSI 33~   - F19
+$CSI 4~    - End      | $CSI 19~   - F8    | $CSI 34~   - F20
+$CSI 5~    - PgUp     | $CSI 20~   - F9    | $CSI 35~   -
+$CSI 6~    - PgDn     | $CSI 21~   - F10   |
+$CSI 7~    - Home     | $CSI 22~   -       |
+$CSI 8~    - End      | $CSI 23~   - F11   |
+$CSI 9~    -          | $CSI 24~   - F12   |
+$CSI 10~   - F0       | $CSI 25~   - F13   |
+$CSI 11~   - F1       | $CSI 26~   - F14   |
+$CSI 12~   - F2       | $CSI 27~   -       |
+$CSI 13~   - F3       | $CSI 28~   - F15   |
+$CSI 14~   - F4       | $CSI 29~   - F16   |
+$CSI 15~   - F5       | $CSI 30~   -       |
 ```
 
 ## Xterm format - `$CSI [mod (%d)] <key (%s)>` or `$CSI [1; <mod (%d)>] <key (%s)>`
