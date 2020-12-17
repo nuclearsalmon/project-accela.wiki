@@ -24,7 +24,7 @@ They exist to improve readability and make it easier to understand the requireme
 * `%(<custom condition>)`: Custom condition(s).
 * `...` can be suffixed to indicate that any amount greater than 0 is accepted
 
-### A few examples
+### Examples
 * Specify a custom length: `%a(length 1-5)`
 * Specify a custom range: `%a(range 9-1005)`
 
