@@ -9,7 +9,7 @@
 
 #### Terminal
 * [[Terminal-Input]]
-  * [Character Sets](./Terminal---Input---Character-Sets)
+  * [[Character Sets]]
 
 #### Network protocol
 * [[Telnet]]
