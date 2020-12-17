@@ -10,6 +10,7 @@
 #### Terminal
 * [[Terminal-Input]]
   * [[Character Sets]]
+  * [[Mouse Tracking]]
 
 #### Network protocol
 * [[Telnet]]
