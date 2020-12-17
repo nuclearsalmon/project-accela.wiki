@@ -34,7 +34,7 @@ They exist to improve readability and make it easier to understand the requireme
 And so on...
 
 ## Some common predefined values
-More values can be defined in each wiki page, these are just some common ones. Additional values are usually at the bottom of said pages, or explained in tables with acronyms.
+More values can be defined in each wiki page, these are just some common ones. Additional values are usually at the bottom of said pages, or explained in tables with acronyms. Uppercase letters are not required, but strongly recommended.
 * `$ESC`: "Escape", character 27.
 * `$CSI`: Control Sequence Inducer, AKA `$ESC\[`
 * `$SP`: "Space", character 32.
