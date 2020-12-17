@@ -8,6 +8,8 @@ Most linux terminals implement it flawlessly however, so that's good. More on th
 
 
 ### Netrunner format
+Netrunner (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
+
 * Initiated by `$CSI ? 1000 h`.
 * Somewhat based on the Xterm spec, but not 100% compatible
   * **Values are offset by 40 instead of 32.**
@@ -16,8 +18,10 @@ Most linux terminals implement it flawlessly however, so that's good. More on th
   * Deviates from xterm standard by only sending the starting click, meaning there is no support for mouse drag.
 
 ### SyncTERM format
+SyncTERM (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
+
 I haven't managed to get SyncTERM's mouse tracking to work,
-but supposedly the following is true about it (take this with a grain of salt):
+but supposedly the following is true about it (take this with a grain of salt)...
 
 * Initiated by `$CSI = 255 h` `$CSI ? 1000 h`.
   * `$CSI = 255 h` enables doorway mode, which supposedly is needed for it to work.
