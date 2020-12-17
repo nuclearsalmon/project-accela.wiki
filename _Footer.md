@@ -1,7 +1,10 @@
-## Formatting
-Unless marked as _literal_, spaces are not to be taken literally, and are only there to improve readability.
+# Formatting Guidelines
+The standards outlined here shall be used in all wiki pages for this project.
+They exist to improve readability and make it easier to understand the requirements for certain sequences, commands and arguments.
 
-### Argument formatting and escaping
+**NOTE:** Unless marked as _literal_, spaces are not to be taken literally, and are only there to improve readability.
+
+## Argument formatting and escaping
 * Character Escaping: `\arg`
 * Optional argument: `[arg]`
 * Required argument: `<arg>`
@@ -13,14 +16,14 @@ Unless marked as _literal_, spaces are not to be taken literally, and are only t
   * For example `$ESC` refers to character 27, "escape".
   * See [predefined values](#predefined-values).
 
-### Value allowance
+## Value allowance
 * `%d`: Digits only.
 * `%a`: Alphanumerics only.
 * `%l`: Letters only.
 * `%s`: String (any).
 * `%(<custom condition>)`: Custom condition(s).
 
-### Some common predefined values
+## Some common predefined values
 More values can be defined in each wiki page, these are just some common ones. Additional values are usually at the bottom of said pages, or explained in tables with acronyms.
 * `$ESC`: "Escape", character 27.
 * `$CSI`: Control Sequence Inducer, AKA `$ESC\[`
