@@ -32,7 +32,7 @@ Button options
 ---
 
 ## Special keys and modifiers
-In addition to reading which key was pressed during input, you can also read any
+In addition to reading which key was pressed during input, you can also read which
 modifier keys which were held down during the keypress.
 
 ### VT format - `$CSI <key> [; <mod> ] ~` 
