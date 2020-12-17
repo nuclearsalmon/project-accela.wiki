@@ -6,8 +6,11 @@ Most linux terminals implement it flawlessly however, so that's good. More on th
 
 ### Xterm format
 
-
 ### Netrunner format
+For unknown reasons, Netrunner deviates from the standard xterm format in this regard.
+* Instead of points starting at 32 they start on 40. 
+* It only sends the starting click, so there is no support for mouse drag or movement tracking.
+
 `$CSI M 0 <x (%s)> <y (%s)>`
 
 ### Value table
