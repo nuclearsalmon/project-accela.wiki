@@ -46,16 +46,16 @@ For TUI, BBS or MUD developers, I recommend implementing support for this additi
 
 ### Value table
 ```
-<esc>[A     - Up          <esc>[K     -            <esc>[U     -
-<esc>[B     - Down        <esc>[L     -            <esc>[V     -
-<esc>[C     - Right       <esc>[M     -            <esc>[W     -
-<esc>[D     - Left        <esc>[N     -            <esc>[X     -
-<esc>[E     -             <esc>[O     -            <esc>[Y     -
-<esc>[F     - End         <esc>[1P    - F1         <esc>[Z     -
-<esc>[G     - Keypad 5    <esc>[1Q    - F2
-<esc>[H     - Home        <esc>[1R    - F3
-<esc>[I     -             <esc>[1S    - F4
-<esc>[J     -             <esc>[T     -
+$CSI A     - Up       | $CSI K     -      | @CSI U     -
+$CSI B     - Down     | $CSI L     -      | @CSI V     -
+$CSI C     - Right    | $CSI M     -      | @CSI W     -
+$CSI D     - Left     | $CSI N     -      | @CSI X     -
+$CSI E     -          | $CSI O     -      | @CSI Y     -
+$CSI F     - End      | $CSI 1P    - F1   | @CSI Z     -
+$CSI G     - Keypad 5 | $CSI 1Q    - F2   |
+$CSI H     - Home     | $CSI 1R    - F3   |
+$CSI I     -          | $CSI 1S    - F4   |
+$CSI J     -          | $CSI T     -      |
 ```
 
 ---
