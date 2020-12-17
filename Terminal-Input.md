@@ -35,7 +35,7 @@ Button options
 In addition to reading which key was pressed during input, you can also read which
 modifier keys which were held down during the keypress. There are two formats for this - VT and Xterm input sequences.
 
-### VT format - `$CSI <key> [; <mod> ] ~` 
+### VT format - `$CSI <key (%s)> [; <mod (%d)> ] ~` 
 If the terminating character is '~', the first number must be present and is a keycode number,
 the second number is an optional modifier value.
 
@@ -62,7 +62,7 @@ the second number is an optional modifier value.
 <esc>[15~   - F5          <esc>[30~   -
 ```
 
-### Xterm format - `$CSI [mod] <key>` or `$CSI [1; <mod>] <key>`
+### Xterm format - `$CSI [mod (%d)] <key (%s)>` or `$CSI [1; <mod (%d)>] <key (%s)>`
 If the terminating character is a letter, the letter is the keycode value,
 and the optional number is the modifier value.
 
