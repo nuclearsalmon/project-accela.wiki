@@ -1,8 +1,7 @@
 # Terminal - Input sequences
 
-## Mouse input
-Support for mouse tracking in most BBS-aimed terminals seems to be shaky at best.
-Most linux terminals implement it flawlessly however, so that's good. More on this later.
+## Mouse Tracking
+Most linux terminals seem to have implemented support for mouse tracking, however most BBS-aimed terminals don't, or they deviate from the standards set by VT and Xterm.
 
 ### Xterm format
 
