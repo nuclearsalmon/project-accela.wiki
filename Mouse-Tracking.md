@@ -6,8 +6,8 @@ Most linux terminals seem to have implemented support for mouse tracking, howeve
 ### Xterm format
 Xterm's mouse format is the standard that is expected from most terminals. 
 
-* To enable mouse tracking: `$CSI ? <mode (%d (length 1-4)> h`
-* To disable mouse tracking: `$CSI ? <mode (%d (length 1-4))> h`
+* To enable mouse tracking: `$CSI ? <mode (%d...> h`
+* To disable mouse tracking: `$CSI ? <mode (%d...> h`
 
 ### NetRunner format
 NetRunner (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
