@@ -20,6 +20,6 @@ Unless marked as _literal_, spaces are not to be taken literally, and are only t
   * See [[#predefined-values]].
 
 ### Predefined values
-`$ESC`: "Escape", character 27.
-`$CSI`: Control Sequence Inducer, AKA `$ESC\[`
-`$SP`: "Space", character 32.
+* `$ESC`: "Escape", character 27.
+* `$CSI`: Control Sequence Inducer, AKA `$ESC\[`
+* `$SP`: "Space", character 32.
