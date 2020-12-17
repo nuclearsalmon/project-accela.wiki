@@ -53,7 +53,7 @@ and the optional number is the modifier value.
 
 ---
 
-## The modifier value
+## Modifier values
 The modifier is a digit that defaults to 1. After subtracting one (1) it becomes a bitmap of modifier keys being pressed:
 `META-CTRL-ALT-SHIFT`, or in when represented as binary `8-4-2-1`.
 
