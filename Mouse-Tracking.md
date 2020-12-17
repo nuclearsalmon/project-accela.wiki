@@ -1,0 +1,55 @@
+# Mouse Tracking
+Most linux terminals seem to have implemented support for mouse tracking, however most BBS-aimed terminals don't, or they deviate from the standards set by Xterm.
+
+## Xterm format
+Xterm supports a variety of mouse modes,
+
+## Netrunner format
+Netrunner (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
+
+* Initiated by `$CSI ? 1000 h`.
+* Somewhat based on the Xterm spec, but not 100% compatible
+  * **Values are offset by 40 instead of 32.**
+  * The sequences are formatted as `$CSI M 0 <x (%s)> <y (%s)>`, does not follow Xterm specifications.
+  * Only supports mode `1000`, meaning there is no support for movement tracking.
+  * Deviates from xterm standard by only sending the starting click, meaning there is no support for mouse drag.
+
+## SyncTERM format
+SyncTERM (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
+
+I haven't managed to get SyncTERM's mouse tracking to work,
+but supposedly the following is true about it (take this with a grain of salt)...
+
+* Initiated by `$CSI = 255 h` `$CSI ? 1000 h`.
+  * `$CSI = 255 h` enables doorway mode, which supposedly is needed for it to work.
+* Somewhat based on the Xterm spec, but not 100% compatible
+  * The sequences are formatted the same as Xterm
+  * Only supports mode `1000`, meaning there is no support for movement tracking.
+  * Deviates from xterm standard by only sending the starting click, meaning there is no support for mouse drag.
+
+## Value table
+```
+Mouse mod bits
+             1
+            2|
+           4||
+          8|||
+        16||||
+       32|||||
+      64||||||
+    128|||||||
+      ||||||||
+      vvvvvvvv
+      00000000
+      --^--^-^
+        |  | |
+more mods  | |
+   modifiers |
+        button
+
+Button options
+0 = MB1 pressed
+1 = MB2 pressed
+2 = MB3 pressed
+3 = released
+```
