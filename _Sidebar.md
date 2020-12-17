@@ -10,5 +10,5 @@
 #### Terminal
 * [[Terminal Input]]
 
-#### Network protocols
+#### Network protocol
 * [[Telnet]]
