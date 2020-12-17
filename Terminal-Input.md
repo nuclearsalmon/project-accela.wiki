@@ -1,5 +1,3 @@
-# Terminal - Input
-
 ## Table of Contents
 * [[Terminal-Input]]
   * [[Character Sets]]
