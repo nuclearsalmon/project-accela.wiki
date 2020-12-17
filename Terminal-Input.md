@@ -62,7 +62,7 @@ the second number is an optional modifier value.
 <esc>[15~   - F5          <esc>[30~   -
 ```
 
-### Xterm format - `$CSI [mod] <key>` 
+### Xterm format - `$CSI [mod] <key>` or `$CSI [1; <mod>] <key>`
 If the terminating character is a letter, the letter is the keycode value,
 and the optional number is the modifier value.
 
