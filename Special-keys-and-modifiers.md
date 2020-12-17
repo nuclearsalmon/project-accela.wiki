@@ -33,9 +33,16 @@ the second number is an optional modifier value.
 If the terminating character is a letter, the letter is the keycode value,
 and the optional number is the modifier value.
 
+### Comment on unexpected/nonstandard behavior
+During testing I've found that certain terminals (such as "Kitty") append `1;` to the modifier.
+I have yet to find this mentioned anywhere in xterm documentation, and I'm uncertain as to why it does this.
+
+For TUI, BBS or MUD developers, I recommend implementing support for this additional format to ensure compatibility across terminals.
+
 ### Examples
 * Example with no modifier `$CSI F`
 * Example with modifier `$CSI 5F`
+* Example with modifier and nonstandard format `$CSI 1;5F`
 
 ### Value table
 ```
