@@ -2,9 +2,11 @@
 In addition to reading which key was pressed during input, you can also read which
 modifier keys which were held down during the keypress. There are two formats for this - VT and Xterm input sequences.
 
-## VT format - `$CSI <key (%s)> [; <mod (%d)> ] ~` 
+## VT format
 If the terminating character is '~', the first number must be present and is a keycode number,
 the second number is an optional modifier value.
+
+* **`$CSI <key (%s)> [; <mod (%d)> ] ~`**
 
 ## Examples
 * Example with no modifier: `$CSI 4~`
@@ -29,11 +31,14 @@ $CSI 14~   - F4       | $CSI 29~   - F16   |
 $CSI 15~   - F5       | $CSI 30~   -       |
 ```
 
-## Xterm format - `$CSI [mod (%d)] <key (%s)>` or `$CSI [1; <mod (%d)>] <key (%s)>`
+## Xterm format
 If the terminating character is a letter, the letter is the keycode value,
 and the optional number is the modifier value.
 
-### Comment on unexpected/nonstandard behavior
+* **`$CSI [mod (%d)] <key (%l)>`** (Standard)
+* **`$CSI [1; <mod (%d)>] <key (%l)>`** (Non-standard)
+
+### Unexpected/Non-standard behavior
 During testing I've found that certain terminals (such as "Kitty") append `1;` to the modifier.
 I have yet to find this mentioned anywhere in xterm documentation, and I'm uncertain as to why it does this.
 
