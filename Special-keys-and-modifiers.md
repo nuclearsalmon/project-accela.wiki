@@ -8,7 +8,7 @@ the second number is an optional modifier value.
 
 * **`$CSI <key (%s)> [; <mod (%d)> ] ~`**
 
-## Examples
+### Examples
 * Example with no modifier: `$CSI 4~`
 * Example with modifier `$CSI 4;2~`
 
@@ -38,7 +38,7 @@ and the optional number is the modifier value.
 * **`$CSI [mod (%d)] <key (%l)>`** (Standard)
 * **`$CSI [1; <mod (%d)>] <key (%l)>`** (Non-standard)
 
-### Unexpected/Non-standard behavior
+### Non-standard sequence variations
 During testing I've found that certain terminals (such as "Kitty") append `1;` to the modifier.
 I have yet to find this mentioned anywhere in xterm documentation, and I'm uncertain as to why it does this.
 
