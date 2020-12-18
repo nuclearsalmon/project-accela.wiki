@@ -36,7 +36,7 @@ but supposedly the following is true about it (take this with a grain of salt)..
   * Deviates from xterm standard by only sending the starting click, meaning there is no support for mouse drag.
 
 
-## Modifier byte
+## The modifier byte
 The modifier byte tells us more information about the button press
 ```
 Mouse mod bits
