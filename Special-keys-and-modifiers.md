@@ -106,6 +106,25 @@ I recommend using something akin to this [example](#modkey-example-code) if you 
  Meta + Ctrl + Alt         | 15         | 14                   
  Meta + Ctrl + Alt + Shift | 16         | 15                   
 
+| Meta | Ctrl | Alt | Shift | Value (raw) | Value (valid bitmap) |
+| ---- | ---- | --- | ----- | ----------- | -------------------- |
+|      |      |     |       | 1           | 0                    |
+|      |      |     | X     | 2           | 1                    |
+|      |      | X   |       | 3           | 2                    |
+|      |      | X   | X     | 4           | 3                    |
+|      | X    |     |       | 5           | 4                    |
+|      | X    |     | X     | 6           | 5                    |
+|      | X    | X   |       | 7           | 6                    |
+|      | X    | X   | X     | 8           | 7                    |
+| X    |      |     |       | 9           | 8                    |
+| X    |      |     | X     | 10          | 9                    |
+| X    |      | X   |       | 11          | 10                   |
+| X    |      | X   | X     | 12          | 11                   |
+| X    | X    |     |       | 13          | 12                   |
+| X    | X    |     | X     | 14          | 13                   |
+| X    | X    | X   |       | 15          | 14                   |
+| X    | X    | X   | X     | 16          | 15                   |
+
 <a name="modkey-example-code"></a>
 ### Example code (java)
 ```java
