@@ -61,8 +61,14 @@ $CSI J   -            | $CSI T    -      |
 ---
 
 ## Modifier values
-The modifier is a digit that defaults to 1. After subtracting one (1) it becomes a bitmap of modifier keys being pressed:
-`META-CTRL-ALT-SHIFT`, or in when represented as binary `8-4-2-1`.
+The modifier is a number, which defaults to 1 when no modifier keys are pressed. After subtracting 1, the byte representation of the number becomes a so-called "bitmap", which lets us figure out which keys were pressed.
+
+The bitmap is laid out like this:
+* `Meta-Ctrl-Alt-Shift`
+  * `Meta`: + 8
+  * `Ctrl`: + 4 
+  * `Alt`: + 2 
+  * `Shift`: + 1
 
 ### Examples
 * `$CSI 4 ; 2 ~`
@@ -76,43 +82,36 @@ The modifier is a digit that defaults to 1. After subtracting one (1) it becomes
 This is merely meant to be used as a bug/sanity check, 
 I recommend using something akin to this [example](#modkey-example-code) if you want to calculate the value.
 
-  Code   | Modifiers
--------- | -------------------------
-   2     | Shift
-   3     | Alt
-   4     | Shift + Alt
-   5     | Control
-   6     | Shift + Control
-   7     | Alt + Control
-   8     | Shift + Alt + Control
-   9     | Meta
-   10    | Meta + Shift
-   11    | Meta + Alt
-   12    | Meta + Alt + Shift
-   13    | Meta + Ctrl
-   14    | Meta + Ctrl + Shift
-   15    | Meta + Ctrl + Alt
-   16    | Meta + Ctrl + Alt + Shift
+Modifiers                 | Code       | Code (valid bitmap)
+--------------------------|------------|--------------------
+None                      | 1          | 0
+Shift                     | 2          | 1                   
+Alt                       | 3          | 2                   
+Shift + Alt               | 4          | 3                   
+Control                   | 5          | 4                   
+Shift + Control           | 6          | 5                   
+Alt + Control             | 7          | 6                   
+Shift + Alt + Control     | 8          | 7                   
+Meta                      | 9          | 8                   
+Meta + Shift              | 10         | 9                   
+Meta + Alt                | 11         | 10                  
+Meta + Alt + Shift        | 12         | 11                  
+Meta + Ctrl               | 13         | 12                  
+Meta + Ctrl + Shift       | 14         | 13                  
+Meta + Ctrl + Alt         | 15         | 14                  
+Meta + Ctrl + Alt + Shift | 16         | 15                             
 
 <a name="modkey-example-code"></a>
 ### Example code (java)
 ```java
-/*
- * @param modifier The modifier char (as int).
- * @return An array of modifier key states in the following order: { META, CTRL, ALT, SHIFT }.
- */
-boolean[] calculateModKeys(int modifier){
-    // Order: { META, CTRL, ALT, SHIFT }.
-    boolean[] modifierBits = new boolean[]{ false, false, false, false };
-    
-    // Subtract 1 to create a valid bitmap
-    modifier--;
-    
-    // Calculate which modifier keys were active
-    for (int i = 3; i >= 0; i--) {
-        modifierBits[i] = ((modifier >> i) & 1) == 1;
-    }
-    
-    return modifierBits;
+// Order: { META, CTRL, ALT, SHIFT }
+boolean[] modifierBits = new boolean[]{false, false, false, false};
+
+// Subtract 1 to create a valid bitmap
+modifier--;
+
+// Calculate which modifier keys were active
+for (int i = 3; i >= 0; i--) {
+    modifierBits[3 - i] = ((modifier >> i) & 1) == 1;
 }
 ```
