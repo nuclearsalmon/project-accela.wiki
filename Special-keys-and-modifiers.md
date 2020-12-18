@@ -106,6 +106,7 @@ I recommend using something akin to this [example](#modkey-example-code) if you 
 | X    | X    | X   |       | 15          | 14                   |
 | X    | X    | X   | X     | 16          | 15                   |
 
+An alternative table, it's a bit easier to read in my opinion.
 | Modifier keys             | Value      | Value (valid bitmap) |
 | ------------------------- | ---------- | -------------------- |
 | None                      | 1          | 0                    |
