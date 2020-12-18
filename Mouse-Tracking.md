@@ -1,10 +1,10 @@
 # Mouse Tracking
-Most linux terminals seem to have implemented support for mouse tracking, however most BBS-aimed terminals either don't, or they frequently deviate from the standards set by Xterm.
+Most linux terminals seem to have implemented support for mouse tracking, however most terminals intended for being used with BBS'es either don't, or they deviate from the standards set by Xterm. This page is intended to describe both the established standards, as well as most of the non-standard implementations out there.
 
-## Formats
+## Mouse tracking formats
 
-### Xterm format
-Xterm's mouse format is the standard that is expected from most terminals. It supports a wide variety of mouse tracking modes.
+### Xterm
+Xterm's mouse format is the most common standard. It supports a wide variety of mouse tracking modes, featuring motion tracking and selection features.
 
 * To enable mouse tracking: `$CSI ? <mode (%d...)> h`
 * To disable mouse tracking: `$CSI ? <mode (%d...)> l`
@@ -12,7 +12,7 @@ Xterm's mouse format is the standard that is expected from most terminals. It su
 #### Mouse tracking modes
 tbd.
 
-### NetRunner format
+### NetRunner
 NetRunner (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
 
 * Initiated by `$CSI ? 1000 h`.
@@ -22,7 +22,7 @@ NetRunner (a terminal for BBSing) deviates from the standard mouse protocols pro
   * Only supports mode `1000`, meaning there is no support for movement tracking.
   * Deviates from xterm standard by only sending the starting click, meaning there is no support for mouse drag.
 
-### SyncTERM format
+### SyncTERM
 SyncTERM (a terminal for BBSing) deviates from the standard mouse protocols proposed by the xterm specifications.
 
 I haven't managed to get SyncTERM's mouse tracking to work,
