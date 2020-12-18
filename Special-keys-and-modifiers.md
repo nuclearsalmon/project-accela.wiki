@@ -87,25 +87,6 @@ The bitmap is laid out like this:
 This is only meant to be used as a bug/sanity check.
 I recommend using something akin to this [example](#modkey-example-code) if you want to calculate the value.
 
- Modifier keys             | Value      | Value (valid bitmap) 
--------------------------- | ---------- | ---------------------
- None                      | 1          | 0                    
- Shift                     | 2          | 1                    
- Alt                       | 3          | 2                    
- Shift + Alt               | 4          | 3                    
- Control                   | 5          | 4                    
- Shift + Control           | 6          | 5                    
- Alt + Control             | 7          | 6                    
- Shift + Alt + Control     | 8          | 7                    
- Meta                      | 9          | 8                    
- Meta + Shift              | 10         | 9                    
- Meta + Alt                | 11         | 10                   
- Meta + Alt + Shift        | 12         | 11                   
- Meta + Ctrl               | 13         | 12                   
- Meta + Ctrl + Shift       | 14         | 13                   
- Meta + Ctrl + Alt         | 15         | 14                   
- Meta + Ctrl + Alt + Shift | 16         | 15                   
-
 | Meta | Ctrl | Alt | Shift | Value (raw) | Value (valid bitmap) |
 | ---- | ---- | --- | ----- | ----------- | -------------------- |
 |      |      |     |       | 1           | 0                    |
@@ -125,17 +106,52 @@ I recommend using something akin to this [example](#modkey-example-code) if you 
 | X    | X    | X   |       | 15          | 14                   |
 | X    | X    | X   | X     | 16          | 15                   |
 
+| Modifier keys             | Value      | Value (valid bitmap) |
+| ------------------------- | ---------- | -------------------- |
+| None                      | 1          | 0                    |
+| Shift                     | 2          | 1                    |
+| Alt                       | 3          | 2                    |
+| Shift + Alt               | 4          | 3                    |
+| Control                   | 5          | 4                    |
+| Shift + Control           | 6          | 5                    |
+| Alt + Control             | 7          | 6                    |
+| Shift + Alt + Control     | 8          | 7                    |
+| Meta                      | 9          | 8                    |
+| Meta + Shift              | 10         | 9                    |
+| Meta + Alt                | 11         | 10                   |
+| Meta + Alt + Shift        | 12         | 11                   |
+| Meta + Ctrl               | 13         | 12                   |
+| Meta + Ctrl + Shift       | 14         | 13                   |
+| Meta + Ctrl + Alt         | 15         | 14                   |
+| Meta + Ctrl + Alt + Shift | 16         | 15                   |
+
 <a name="modkey-example-code"></a>
 ### Example code (java)
 ```java
-// Order: { META, CTRL, ALT, SHIFT }
-boolean[] modifierBits = new boolean[]{false, false, false, false};
-
-// Subtract 1 to create a valid bitmap
-modifier--;
-
-// Calculate which modifier keys were active
-for (int i = 3; i >= 0; i--) {
-    modifierBits[3 - i] = ((modifier >> i) & 1) == 1;
+SpecialInputEvent parseSpecialKey(@NotNull String keycode, int modifier) {
+    SpecialInputEvent.SpecialKey specialKey = sequenceMap.get(keycode);
+    // If there's no special key we don't need to continue
+    if (specialKey == null) return null;
+    
+    // Order: { META, CTRL, ALT, SHIFT }.
+    boolean[] modifierBits = new boolean[]{false, false, false, false};
+    
+    // Subtract 1 to create a valid bitmap
+    modifier--;
+    
+    // Calculate which modifier keys were active
+    for (int i = 3; i >= 0; i--) {
+        modifierBits[3 - i] = ((modifier >> i) & 1) == 1;
+    }
+    
+    // Return the resulting values
+    return new SpecialInputEvent(
+            plugin,
+            specialKey,
+            modifierBits[0],
+            modifierBits[1],
+            modifierBits[2],
+            modifierBits[3]
+    );
 }
 ```
