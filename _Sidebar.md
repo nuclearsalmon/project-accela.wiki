@@ -9,9 +9,9 @@
 
 #### Terminal
 * [[Character Sets]]
-* [[Terminal Input]]
-  * [[Mouse Tracking]]
+* Input
   * [[Special Keys and Modifiers]]
+  * [[Mouse Tracking]]
 
 #### Network protocol
 * [[Telnet]]
