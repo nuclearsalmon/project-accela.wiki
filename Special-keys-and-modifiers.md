@@ -12,7 +12,7 @@ the second number is an optional modifier value.
 * Example with no modifier: `$CSI 4~`
 * Example with modifier: `$CSI 4;2~`
 
-### Value table
+### Value tables
 ```
 $CSI 1~    - Home     | $CSI 16~   -       | $CSI 31~   - F17
 $CSI 2~    - Insert   | $CSI 17~   - F6    | $CSI 32~   - F18
