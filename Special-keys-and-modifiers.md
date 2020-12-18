@@ -127,6 +127,8 @@ I recommend using something akin to this [example](#modkey-example-code) if you 
 
 <a name="modkey-example-code"></a>
 ### Example code (java)
+This is an exert from my input event parser, feel free to modify it according to your own needs.
+
 ```java
 SpecialInputEvent parseSpecialKey(@NotNull String keycode, int modifier) {
     SpecialInputEvent.SpecialKey specialKey = sequenceMap.get(keycode);
