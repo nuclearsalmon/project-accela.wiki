@@ -10,7 +10,7 @@ the second number is an optional modifier value.
 
 ### Examples
 * Example with no modifier: `$CSI 4~`
-* Example with modifier `$CSI 4;2~`
+* Example with modifier: `$CSI 4;2~`
 
 ### Value table
 ```
@@ -45,9 +45,9 @@ I have yet to find this mentioned anywhere in xterm documentation, and I'm uncer
 For TUI, BBS or MUD developers, I recommend implementing support for this additional format to ensure compatibility across terminals.
 
 ### Examples
-* Example with no modifier `$CSI F`
-* Example with modifier `$CSI 5F`
-* Example with modifier and nonstandard format `$CSI 1;5F`
+* Example with no modifier: `$CSI F`
+* Example with modifier, in standard format: `$CSI 5F`
+* Example with modifier, in non-standard format: `$CSI 1;5F`
 
 ### Value table
 ```
