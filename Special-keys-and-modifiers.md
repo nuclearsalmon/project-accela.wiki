@@ -87,24 +87,24 @@ The bitmap is laid out like this:
 This is only meant to be used as a bug/sanity check.
 I recommend using something akin to this [example](#modkey-example-code) if you want to calculate the value.
 
-Modifiers                 | Code       | Code (valid bitmap)
---------------------------|------------|--------------------
-None                      | 1          | 0
-Shift                     | 2          | 1                   
-Alt                       | 3          | 2                   
-Shift + Alt               | 4          | 3                   
-Control                   | 5          | 4                   
-Shift + Control           | 6          | 5                   
-Alt + Control             | 7          | 6                   
-Shift + Alt + Control     | 8          | 7                   
-Meta                      | 9          | 8                   
-Meta + Shift              | 10         | 9                   
-Meta + Alt                | 11         | 10                  
-Meta + Alt + Shift        | 12         | 11                  
-Meta + Ctrl               | 13         | 12                  
-Meta + Ctrl + Shift       | 14         | 13                  
-Meta + Ctrl + Alt         | 15         | 14                  
-Meta + Ctrl + Alt + Shift | 16         | 15                             
+ Modifier keys             | Value      | Value (valid bitmap) 
+-------------------------- | ---------- | ---------------------
+ None                      | 1          | 0                    
+ Shift                     | 2          | 1                    
+ Alt                       | 3          | 2                    
+ Shift + Alt               | 4          | 3                    
+ Control                   | 5          | 4                    
+ Shift + Control           | 6          | 5                    
+ Alt + Control             | 7          | 6                    
+ Shift + Alt + Control     | 8          | 7                    
+ Meta                      | 9          | 8                    
+ Meta + Shift              | 10         | 9                    
+ Meta + Alt                | 11         | 10                   
+ Meta + Alt + Shift        | 12         | 11                   
+ Meta + Ctrl               | 13         | 12                   
+ Meta + Ctrl + Shift       | 14         | 13                   
+ Meta + Ctrl + Alt         | 15         | 14                   
+ Meta + Ctrl + Alt + Shift | 16         | 15                   
 
 <a name="modkey-example-code"></a>
 ### Example code (java)
