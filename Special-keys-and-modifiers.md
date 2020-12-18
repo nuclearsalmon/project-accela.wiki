@@ -51,12 +51,12 @@ For TUI, BBS or MUD developers, I recommend implementing support for this additi
 
 ### Value table
 ```
-$CSI A   - Up         | $CSI K    -      | @CSI U   -
-$CSI B   - Down       | $CSI L    -      | @CSI V   -
-$CSI C   - Right      | $CSI M    -      | @CSI W   -
-$CSI D   - Left       | $CSI N    -      | @CSI X   -
-$CSI E   -            | $CSI O    -      | @CSI Y   -
-$CSI F   - End        | $CSI 1P   - F1   | @CSI Z   -
+$CSI A   - Up         | $CSI K    -      | $CSI U   -
+$CSI B   - Down       | $CSI L    -      | $CSI V   -
+$CSI C   - Right      | $CSI M    -      | $CSI W   -
+$CSI D   - Left       | $CSI N    -      | $CSI X   -
+$CSI E   -            | $CSI O    -      | $CSI Y   -
+$CSI F   - End        | $CSI 1P   - F1   | $CSI Z   -
 $CSI G   - Keypad 5   | $CSI 1Q   - F2   |
 $CSI H   - Home       | $CSI 1R   - F3   |
 $CSI I   -            | $CSI 1S   - F4   |
