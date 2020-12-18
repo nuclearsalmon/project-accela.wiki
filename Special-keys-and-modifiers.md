@@ -84,7 +84,7 @@ The bitmap is laid out like this:
   * Modifier(s): SHIFT, CTRL
 
 ### Value table
-This is merely meant to be used as a bug/sanity check, 
+This is only meant to be used as a bug/sanity check.
 I recommend using something akin to this [example](#modkey-example-code) if you want to calculate the value.
 
 Modifiers                 | Code       | Code (valid bitmap)
