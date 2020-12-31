@@ -66,9 +66,9 @@ $CSI J   -            | $CSI T    -      |
 ---
 
 ## Modifier values
-The modifier is a number, which defaults to 1 when no modifier keys are pressed. After subtracting 1, the byte representation of the number becomes a so-called "bitmap", which lets us figure out which keys were pressed.
+The modifier is a digit, which defaults to 1 when no modifier keys are pressed. After subtracting 1 from the modifier, the byte representation of it becomes a so-called "bitmap", which lets us figure out which keys were pressed.
 
-The bitmap is laid out like this:
+The bitmap is laid out like this (`0 + %d...`):
 * `Meta-Ctrl-Alt-Shift`
   * `Meta`: + 8
   * `Ctrl`: + 4 
@@ -78,10 +78,10 @@ The bitmap is laid out like this:
 ### Examples
 * `$CSI 4 ; 2 ~`
   * Key: End
-  * Modifier(s): SHIFT
+  * Modifier(s): SHIFT. (`2 - 1 = 1`, `1 = SHIFT`)
 * `$CSI 6C`
   * Key: Arrow right
-  * Modifier(s): SHIFT, CTRL
+  * Modifier(s): SHIFT, CTRL. (`6 - 1 = 5`, `4 = CTRL`, `1 = SHIFT`, `CTRL + SHIFT = 4 + 1 = 5`)
 
 ### Value table
 This is only meant to be used as a bug/sanity check.
@@ -107,24 +107,24 @@ I recommend using something akin to this [example](#modkey-example-code) if you 
 | X    | X    | X   | X     | 16          | 15                   |
 
 An alternative table, it's a bit easier to read in my opinion.
-| Modifier keys             | Value      | Value (valid bitmap) |
-| ------------------------- | ---------- | -------------------- |
-| None                      | 1          | 0                    |
-| Shift                     | 2          | 1                    |
-| Alt                       | 3          | 2                    |
-| Shift + Alt               | 4          | 3                    |
-| Control                   | 5          | 4                    |
-| Shift + Control           | 6          | 5                    |
-| Alt + Control             | 7          | 6                    |
-| Shift + Alt + Control     | 8          | 7                    |
-| Meta                      | 9          | 8                    |
-| Meta + Shift              | 10         | 9                    |
-| Meta + Alt                | 11         | 10                   |
-| Meta + Alt + Shift        | 12         | 11                   |
-| Meta + Ctrl               | 13         | 12                   |
-| Meta + Ctrl + Shift       | 14         | 13                   |
-| Meta + Ctrl + Alt         | 15         | 14                   |
-| Meta + Ctrl + Alt + Shift | 16         | 15                   |
+| Modifier keys             | Value (raw) | Value (valid bitmap) |
+| ------------------------- | ----------  | -------------------- |
+| None                      | 1           | 0                    |
+| Shift                     | 2           | 1                    |
+| Alt                       | 3           | 2                    |
+| Shift + Alt               | 4           | 3                    |
+| Control                   | 5           | 4                    |
+| Shift + Control           | 6           | 5                    |
+| Alt + Control             | 7           | 6                    |
+| Shift + Alt + Control     | 8           | 7                    |
+| Meta                      | 9           | 8                    |
+| Meta + Shift              | 10          | 9                    |
+| Meta + Alt                | 11          | 10                   |
+| Meta + Alt + Shift        | 12          | 11                   |
+| Meta + Ctrl               | 13          | 12                   |
+| Meta + Ctrl + Shift       | 14          | 13                   |
+| Meta + Ctrl + Alt         | 15          | 14                   |
+| Meta + Ctrl + Alt + Shift | 16          | 15                   |
 
 <a name="modkey-example-code"></a>
 ### Example code (java)
