@@ -5,7 +5,7 @@ They exist to improve readability and make it easier to understand the requireme
 **NOTE:** Unless marked as _literal_, spaces are not to be taken literally, and are only there to improve readability.
 
 ## Argument formatting and escaping
-* Character Escaping: `\arg`
+* Escaping: `\arg` (read as `arg`)
 * Optional argument: `[arg]`
 * Required argument: `<arg>`
 * Default value: `{arg}`
@@ -29,7 +29,7 @@ They exist to improve readability and make it easier to understand the requireme
 * Specify a custom range: `%a(range 9-1005)`
 
 ## Some common predefined values
-More values can be defined in each wiki page, these are just some common ones. Additional values are usually at the bottom of said pages, or explained in tables with acronyms. Uppercase letters are not required, but strongly recommended.
+More values can be defined in each wiki page, these are just some common ones. Additional values are usually at the bottom of said pages, or explained in tables with acronyms. Uppercase letters are not required, but strongly recommended. If uppercase is not suitable then CamelCase is another option.
 * `$ESC`: "Escape", character 27.
 * `$CSI`: Control Sequence Inducer, AKA `$ESC\[`
 * `$SP`: "Space", character 32.
