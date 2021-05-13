@@ -84,47 +84,27 @@ The bitmap is laid out like this (`0 + %d...`):
   * Modifier(s): SHIFT, CTRL. (`6 - 1 = 5`, `4 = CTRL`, `1 = SHIFT`, `CTRL + SHIFT = 4 + 1 = 5`)
 
 ### Value table
-This is only meant to be used as a bug/sanity check.
+This is only meant to be used as a bug/sanity check, don't hardcode it please.
 I recommend using something akin to this [example](#modkey-example-code) if you want to calculate the value.
 
-| Meta | Ctrl | Alt | Shift | Value (raw) | Value (valid bitmap) |
-| ---- | ---- | --- | ----- | ----------- | -------------------- |
-|      |      |     |       | 1           | 0                    |
-|      |      |     | X     | 2           | 1                    |
-|      |      | X   |       | 3           | 2                    |
-|      |      | X   | X     | 4           | 3                    |
-|      | X    |     |       | 5           | 4                    |
-|      | X    |     | X     | 6           | 5                    |
-|      | X    | X   |       | 7           | 6                    |
-|      | X    | X   | X     | 8           | 7                    |
-| X    |      |     |       | 9           | 8                    |
-| X    |      |     | X     | 10          | 9                    |
-| X    |      | X   |       | 11          | 10                   |
-| X    |      | X   | X     | 12          | 11                   |
-| X    | X    |     |       | 13          | 12                   |
-| X    | X    |     | X     | 14          | 13                   |
-| X    | X    | X   |       | 15          | 14                   |
-| X    | X    | X   | X     | 16          | 15                   |
-
-An alternative table, it's a bit easier to read in my opinion.
-| Modifier keys             | Value (raw) | Value (valid bitmap) |
-| ------------------------- | ----------  | -------------------- |
-| None                      | 1           | 0                    |
-| Shift                     | 2           | 1                    |
-| Alt                       | 3           | 2                    |
-| Shift + Alt               | 4           | 3                    |
-| Control                   | 5           | 4                    |
-| Shift + Control           | 6           | 5                    |
-| Alt + Control             | 7           | 6                    |
-| Shift + Alt + Control     | 8           | 7                    |
-| Meta                      | 9           | 8                    |
-| Meta + Shift              | 10          | 9                    |
-| Meta + Alt                | 11          | 10                   |
-| Meta + Alt + Shift        | 12          | 11                   |
-| Meta + Ctrl               | 13          | 12                   |
-| Meta + Ctrl + Shift       | 14          | 13                   |
-| Meta + Ctrl + Alt         | 15          | 14                   |
-| Meta + Ctrl + Alt + Shift | 16          | 15                   |
+| Modifier keys             | Meta | Ctrl | Alt | Shift | Value (raw) | Value (valid bitmap) |
+| ------------------------- | ---- | ---- | --- | ----- | ----------- | -------------------- |
+| None                      |      |      |     |       | 1           | 0                    |
+| Shift                     |      |      |     | X     | 2           | 1                    |
+| Alt                       |      |      | X   |       | 3           | 2                    |
+| Shift + Alt               |      |      | X   | X     | 4           | 3                    |
+| Control                   |      | X    |     |       | 5           | 4                    |
+| Shift + Control           |      | X    |     | X     | 6           | 5                    |
+| Alt + Control             |      | X    | X   |       | 7           | 6                    |
+| Shift + Alt + Control     |      | X    | X   | X     | 8           | 7                    |
+| Meta                      | X    |      |     |       | 9           | 8                    |
+| Meta + Shift              | X    |      |     | X     | 10          | 9                    |
+| Meta + Alt                | X    |      | X   |       | 11          | 10                   |
+| Meta + Alt + Shift        | X    |      | X   | X     | 12          | 11                   |
+| Meta + Ctrl               | X    | X    |     |       | 13          | 12                   |
+| Meta + Ctrl + Shift       | X    | X    |     | X     | 14          | 13                   |
+| Meta + Ctrl + Alt         | X    | X    | X   |       | 15          | 14                   |
+| Meta + Ctrl + Alt + Shift | X    | X    | X   | X     | 16          | 15                   |
 
 <a name="modkey-example-code"></a>
 ### Example code (java)
