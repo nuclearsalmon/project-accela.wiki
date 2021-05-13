@@ -37,7 +37,7 @@ but supposedly the following is true about it (take this with a grain of salt)..
 
 
 ## The modifier byte
-The modifier byte tells us more information about the button press
+The modifier byte tells us more information about the button press.
 ```
 Mouse mod bits
              1
