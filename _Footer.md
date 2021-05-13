@@ -16,7 +16,7 @@ They exist to improve readability and make it easier to understand the requireme
   * For example `$ESC` refers to character 27, "escape".
   * See [predefined values](#some-common-predefined-values).
 
-## Value allowance
+## Value limits
 * `%d`: Single numeric only.
 * `%a`: Single alphanumeric character only.
 * `%l`: Single letter only.
