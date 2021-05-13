@@ -14,7 +14,7 @@ They exist to improve readability and make it easier to understand the requireme
 * Literal `"arg"` or `arg`
 * Acronym or predefined value `$arg`
   * For example `$ESC` refers to character 27, "escape".
-  * See [predefined values](#predefined-values).
+  * See [predefined values](#some-common-predefined-values).
 
 ## Value allowance
 * `%d`: Single numeric only.
